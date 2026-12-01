@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: checkout the code
-        uses: actions/chcekout@v7
+        uses: actions/chcekout@v4
 
       - name: install linter
         run: pip install ruff
