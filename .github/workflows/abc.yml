@@ -33,7 +33,7 @@ jobs:
         run: pwd
 
       - name: List repository files
-        run: ls -la
+        run: ls -ltr
 
       - name: Build completed
         run: echo "GitHub Actions workflow completed successfully!"
