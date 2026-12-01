@@ -1,0 +1,29 @@
+name: CI-CD
+
+on:
+  workflow_dispatch:
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: clone the code
+        run: echo "cloning the code"
+      
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: build with docker
+        run: echo "build with docker"
+      
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: runing test cases  
+        run: echo "runing test cases "
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: deploying the code
+        run: echo "deploying the code"
+      
