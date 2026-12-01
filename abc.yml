@@ -1,0 +1,41 @@
+
+name: Hello World CI Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Hello World Job
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout source code
+        uses: actions/checkout@v4
+
+      - name: Display message
+        run: echo "Hello Harikrishna! Welcome to GitHub Actions"
+
+      - name: Check Linux version
+        run: cat /etc/os-release
+
+      - name: Check Git version
+        run: git --version
+
+      - name: Check current directory
+        run: pwd
+
+      - name: List repository files
+        run: ls -la
+
+      - name: Build completed
+        run: echo "GitHub Actions workflow completed successfully!"
+
