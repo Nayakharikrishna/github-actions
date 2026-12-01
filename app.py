@@ -2,7 +2,7 @@
 def greet(name):
     return f"Hello {name}! Welcome to GitHub Actions."
 
-def add(a, b):
+def add(a, b
     return a + b
 
 if __name__ == "__main__":
