@@ -1,9 +1,10 @@
-#workflow
+
 name: Hello
-# on tells when the workflow should run 
+
+# Trigger the workflow manually
 on:
   workflow_dispatch:
-# jobs tells what the workflow should do
+
 # Define jobs
 jobs:
   say-hello:
@@ -11,5 +12,7 @@ jobs:
 
     steps:
       - name: say hello to everyone
-        run: echo "hello to everyone"
+        run: echo "hello everyone"
+
   
+
