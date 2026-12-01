@@ -22,7 +22,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Display message
-        run: print( "Hello Harikrishna! Welcome to GitHub Actions)"
+        run: print( "Hello Harikrishna! Welcome to GitHub Actions")
         shell: python
 
       - name: Check Linux version
