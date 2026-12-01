@@ -1,0 +1,15 @@
+name: Auto linter
+
+on:
+  push:
+    paths: "*.py"
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout the code
+        uses: actions/chcekout@v5
+
+      - name: install linter
+        run: pip install ruff
