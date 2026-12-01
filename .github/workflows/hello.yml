@@ -1,10 +1,9 @@
-
+#workflow
 name: Hello
-
-# Trigger the workflow manually
+# on tells when the workflow should run 
 on:
   workflow_dispatch:
-
+# jobs tells what the workflow should do
 # Define jobs
 jobs:
   say-hello:
