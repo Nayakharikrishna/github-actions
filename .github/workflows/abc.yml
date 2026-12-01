@@ -6,7 +6,7 @@ on:
     branches:
       - main
     paths:
-      - '.github/workflows/abc.yaml'
+      - '.github/workflows/abc.yml'
 
   workflow_dispatch:
 
