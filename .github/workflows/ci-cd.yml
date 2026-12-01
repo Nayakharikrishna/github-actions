@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
 
 jobs:
+
   code:
     runs-on: ubuntu-latest
     steps:
@@ -11,17 +12,20 @@ jobs:
         run: echo "cloning the code"
       
   build:
+    needs: [code]
     runs-on: ubuntu-latest
     steps:
       - name: build with docker
         run: echo "build with docker"
       
   test:
+    needs: [build]
     runs-on: ubuntu-latest
     steps:
       - name: runing test cases  
         run: echo "runing test cases "
   deploy:
+    needs: [build,code]
     runs-on: ubuntu-latest
     steps:
       - name: deploying the code
